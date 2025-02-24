@@ -90,26 +90,11 @@ Welcome! This guide will walk you through the process of launching a web server 
 9.  **Configure Storage:**
     *   Leave the storage settings as default.
 
-
-10. **Advance Details:**
-    *   Under "User Data" add the following code (the purpose is to execute the script when the instance starts)
-
-`#!/bin/bash`
-`sudo yum update -y`
-`sudo yum install -y httpd`
-`sudo systemctl start httpd`
-`sudo systemctl enable httpd`
-`echo "<html><h1>Welcome to Apache Web Server on Amazon Linux!</h1></html>" >`
-`/var/www/html/index.html`
-
-<img width="642" alt="image" src="https://github.com/user-attachments/assets/a6fca76d-5301-490c-bd65-688acf0fcbc9" />
-<br><br><br>
-
-11. **Review and Launch:**
+10. **Review and Launch:**
     *   Review all the settings you've configured.
     *   Click "Launch instance".
 
-12. **View Launch Status:**
+11. **View Launch Status:**
     *   You'll be redirected to a page showing the launch status.
     *   Click "View Instances" to see your instance in the EC2 Dashboard.
 
@@ -128,18 +113,7 @@ Welcome! This guide will walk you through the process of launching a web server 
         ```bash
         ssh -i "your-key.pem" ec2-user@your-public-ip
         ```
-    *   **Windows (using PuTTY):**
-        *   Download and install PuTTY from [https://www.putty.org/](https://www.putty.org/).
-        *   Run PuTTYgen (PuTTY Key Generator).
-        *   Load your `.pem` file.
-        *   Click "Save private key" and save it as a `.ppk` file.
-        *   Open PuTTY.
-        *   Enter the Public IP address in the "Host Name (or IP address)" field.
-        *   In the left-hand menu, go to "Connection" -> "SSH" -> "Auth".
-        *   Click "Browse" and select your `.ppk` file.
-        *   Click "Open".
-        *   If prompted with the warning `PuTTY Security Alert`, click "Accept".
-        *   When prompted for a login as, type `ec2-user` and press Enter.
+    
 
 3.  **Update Your Server:**
     *   Once connected, run the following commands to update the package manager and install updates:
@@ -208,5 +182,3 @@ Welcome! This guide will walk you through the process of launching a web server 
 **Conclusion**
 
 Congratulations! You've successfully launched an EC2 instance and deployed a simple website.  This is just a starting point. You can now explore more advanced configurations, install different web servers, and deploy more complex applications.  Good luck!
-
-**Disclaimer:** This guide is for educational purposes and provides a basic setup.  Always research and implement security best practices for production environments. AWS pricing and services are subject to change, so always refer to the official AWS documentation.
