@@ -196,6 +196,7 @@ https://github.com/jpsingh88/AWS-SAA-C03/wiki/Launching-a-Website-on-AWS-EC2
 ![image](https://github.com/user-attachments/assets/84c531f2-11c9-45b6-854b-d75ca1e3780e)
 <br><br>
 
+
     *   **Allow Web Traffic (NACL):**  Edit the inbound rules. Set a rule with a lower number to allow traffic.
         *   Rule number: 100
         *   Type: Custom TCP
