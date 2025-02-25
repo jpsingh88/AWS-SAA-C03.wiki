@@ -154,11 +154,13 @@ https://github.com/jpsingh88/AWS-SAA-C03/wiki/Launching-a-Website-on-AWS-EC2
     python3 -m http.server 8000
     ```
 <br>
+
 ![image](https://github.com/user-attachments/assets/e6a72190-0058-410d-b1ee-b18f923ed6cd)
 <br><br>
 4.  **Test Website Access:**
     *   Open your web browser and enter `http://your_public_ip:8000`.
     *   Initially, you probably *won't* see anything because the Security Group only allows SSH traffic.
+
 ![image](https://github.com/user-attachments/assets/8532bf9e-b2b5-4e60-8e29-985d19f55db8)
 <br><br>
 
