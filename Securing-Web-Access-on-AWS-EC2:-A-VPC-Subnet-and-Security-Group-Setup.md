@@ -192,10 +192,8 @@ https://github.com/jpsingh88/AWS-SAA-C03/wiki/Launching-a-Website-on-AWS-EC2
 ![image](https://github.com/user-attachments/assets/a11a64e1-5843-4218-9d96-55a2848dabc8)
 <br><br>
     *   Refresh your web browser. You'll find that the traffic is now blocked, even though the Security Group allows it. This is because NACLs are evaluated *before* Security Groups.
-
 ![image](https://github.com/user-attachments/assets/84c531f2-11c9-45b6-854b-d75ca1e3780e)
 <br><br>
-
 
     *   **Allow Web Traffic (NACL):**  Edit the inbound rules. Set a rule with a lower number to allow traffic.
         *   Rule number: 100
