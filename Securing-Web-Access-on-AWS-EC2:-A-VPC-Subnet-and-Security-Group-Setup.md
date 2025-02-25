@@ -161,8 +161,6 @@ https://github.com/jpsingh88/AWS-SAA-C03/wiki/Launching-a-Website-on-AWS-EC2
     *   Open your web browser and enter `http://your_public_ip:8000`.
     *   Initially, you probably *won't* see anything because the Security Group only allows SSH traffic.
 
-![image](https://github.com/user-attachments/assets/8532bf9e-b2b5-4e60-8e29-985d19f55db8)
-<br><br>
 
 5.  **Configure Security Group to Allow Web Traffic:**
     *   In the EC2 Dashboard, find the security group associated with your instance.
@@ -175,6 +173,8 @@ https://github.com/jpsingh88/AWS-SAA-C03/wiki/Launching-a-Website-on-AWS-EC2
     *   Refresh your web browser. You should now see the directory listing from the Python web server.
 
 ![image](https://github.com/user-attachments/assets/27b81f76-fdbe-4093-86ee-4dc3d622b46b)
+<br><br>
+![image](https://github.com/user-attachments/assets/8532bf9e-b2b5-4e60-8e29-985d19f55db8)
 <br><br>
 
 6.  **Experiment with NACLs:**
