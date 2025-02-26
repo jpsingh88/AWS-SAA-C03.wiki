@@ -134,15 +134,26 @@ Welcome! This guide will walk you through the process of launching a web server 
     sudo yum install httpd -y
     ```
 
+    *   `install httpd`: Tells yum to install the Apache HTTP server package (httpd). 
+
+
 5.  **Start the Web Server:**
     ```bash
     sudo systemctl start httpd
     ```
 
+    *   `systemctl`: A utility to control the system's services and daemons.
+    *   `start`: Tells systemctl to start the httpd service (Apache web server).
+
+
+
 6.  **Enable the Web Server to Start on Boot:**
     ```bash
     sudo systemctl enable httpd
     ```
+
+    *   `enable`: Configures the httpd service to automatically start when the system boots.
+
 
 7.  **Configure the Firewall:**
     *   You might need to configure the firewall to allow HTTP traffic. Run the following commands:
@@ -150,6 +161,16 @@ Welcome! This guide will walk you through the process of launching a web server 
     sudo firewall-cmd --permanent --zone=public --add-service=http
     sudo firewall-cmd --reload
     ```
+
+
+    *   `firewall-cmd`: A tool to manage the firewall dynamically.
+    *   `--permanent`: Saves the rule, so it persists after reboot.
+    *   `--zone=public`: Specifies the firewall zone (network segment) that the rule applies to.
+    *   `--add-service=http`: Allows HTTP traffic through the firewall by opening port 80.
+    *   `--reload`: Applies the changes made to the firewall without restarting the service.
+
+
+
 
 8.  **Create a Simple Website:**
     *   Create a basic `index.html` file:
