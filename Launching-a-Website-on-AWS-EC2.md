@@ -177,6 +177,12 @@ Welcome! This guide will walk you through the process of launching a web server 
     ```bash
     sudo nano /var/www/html/index.html
     ```
+
+    *   `nano`: A command-line text editor.
+    *   `/var/www/html/index.html`: The location where Apache serves the default web page. You edit or create the index.html file here.
+
+
+
     *   Paste the following HTML code into the file:
     ```html
     <!DOCTYPE html>
