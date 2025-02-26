@@ -121,10 +121,13 @@ Welcome! This guide will walk you through the process of launching a web server 
     sudo yum update -y
     ```
 
-        *   `sudo`: Grants temporary superuser privileges (root access) for running the command.
-        *   `yum`: A package manager for RPM-based distributions (e.g., Amazon Linux, CentOS) that installs, updates, and manages software packages.
-        *   `update`: Instructs yum to check and apply any available updates for installed packages.
-        *   `-y`: Automatically answers "yes" to all prompts, allowing updates to proceed without manual confirmation. 
+
+    *   `sudo`: Grants temporary superuser privileges (root access) for running the command.
+    *   `yum`: A package manager for RPM-based distributions (e.g., Amazon Linux, CentOS) that installs, updates, and manages software packages.
+    *   `update`: Instructs yum to check and apply any available updates for installed packages.
+    *   `-y`: Automatically answers "yes" to all prompts, allowing updates to proceed without manual confirmation. 
+
+
 
 4.  **Install a Web Server (Apache):**
     ```bash
